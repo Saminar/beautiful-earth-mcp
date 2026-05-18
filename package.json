@@ -1,0 +1,14 @@
+{
+  "name": "beautiful-earth",
+  "version": "1.0.0",
+  "description": "MCP server for searching documentary content across global documentary websites",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.24.0"
+  }
+}
